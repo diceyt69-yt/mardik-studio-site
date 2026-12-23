@@ -30,7 +30,7 @@ let currentFilter = "all";
 
 const catLabels = {
   banner: "Banner",
-  photo: "Photo",
+  location: "Photo",
   "png-photo": "PNG Photo",
   "png-video": "PNG Video"
 };
