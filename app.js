@@ -1,15 +1,15 @@
 const defaultAssets = [
   {
-    title: "Cyber Gaming YouTube Banner",
+    title: "Gaming YouTube Banner",
     category: "banner",
     url: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&q=80",
     desc: "2560x1440 YouTube channel art template, neon dark theme."
   },
   {
-    title: "Abandoned City Game Location",
-    category: "location",
+    title: "In-Game Photos",
+    category: "Photos",
     url: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80",
-    desc: "HD map location reference for gaming thumbnails & edits."
+    desc: "In-Game photos for gaming thumbnails & edits."
   },
   {
     title: "Glowing Controller PNG Pack",
@@ -30,7 +30,7 @@ let currentFilter = "all";
 
 const catLabels = {
   banner: "Banner",
-  location: "Game Location",
+  photo: "Photo",
   "png-photo": "PNG Photo",
   "png-video": "PNG Video"
 };
